@@ -3,6 +3,12 @@ HANCOM Academy AI course project
 
 팀이름 : 병맛☆
 
+10/13(수)
+https://github.com/theAIGuysCode/yolov4-deepsort
+의 리포지토리를 실험(tiny버전)
+fps도 괜찮게 나와서 일단은 이 리포지토리로 진행할 예정
+opencv를 이용한 동영상 재생도 시도함. 음성을 별개로 재생해야되는 것에 대한 문제 해결이 필요
+
 10/12(화)
 https://github.com/iArunava/YOLOv3-Object-Detection-with-OpenCV
 의 리포지토리를 실험
