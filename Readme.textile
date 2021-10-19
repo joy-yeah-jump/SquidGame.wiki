@@ -3,6 +3,13 @@ HANCOM Academy AI course project
 
 팀이름 : 병맛☆
 
+10/19(화)
+처음잡힌 사각형과 나중에 잡힌 사각형의 교차면적을 구하고, 나중에 잡힌 사각형 면적 기준으로 퍼센테이지 계산
+저 퍼센테이지 숫자로 일단 움직였나를 판단할 생각
+
+10/14-18
+리포지토리 푸시, argument 삭제 등
+
 10/13(수)
 https://github.com/theAIGuysCode/yolov4-deepsort
 의 리포지토리를 실험(tiny버전)
